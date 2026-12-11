@@ -1,5 +1,5 @@
 {
-  "Name": "RoscomVPN_Fix_Player",
+  "Name": "RoscomVPN",
   "GlobalProxy": "true",
   "UseChunkFiles": "true",
   "RemoteDns": "8.8.8.8",
